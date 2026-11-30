@@ -6,16 +6,16 @@ order: 10
 ::: {.callout-note}
 ## Which resources can you use?
 
-You must not transfer data onto personal devices or third party cloud services, unless it is publicly available, open source or you have appropriate permission.
+You should get permission before transferring data onto personal devices or third party cloud services, unless it is publicly available or open source.
 :::
 
 ## Laptop
 
 Your laptop will be supplied by the University.
-We recommend requesting a Windows or Mac device, as this allows you to use desktop versions of the Office 365 apps.
+If you request a Windows or Mac device, this allows you to use desktop versions of the Office 365 apps.
 
-We recommend using your local machine for small projects or those where you'd like to use other software locally without context switching.
-For development we recommend using a Unix-like environment. On Windows, we recommend using [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/).
+Using your local machine for small projects (or those where you'd like to use other software locally) can allow easier working without context switching.
+For development using a Unix-like environment can often make working on code easier. On Windows, you can use [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/) for this.
 
 ::: {.callout-important}
 Always make sure your data is **backed up**.
