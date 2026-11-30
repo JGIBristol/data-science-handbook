@@ -1,6 +1,6 @@
-# Research Engineering Handbook
+# Research Engineering Group Handbook
 
-This is the handbook for the Research Engineering group at the University of Bristol.
+This is the handbook for the Research Engineering Group (REG) at the University of Bristol.
 
 Read it at: <https://bristol-reg.github.io/handbook/>
 
